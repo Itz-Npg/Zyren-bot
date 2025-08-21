@@ -18,7 +18,7 @@ Before setting up the bot, ensure you have the following installed:
 2. **Install the required Python packages:**
 
    ```sh
-    npm insta;;
+    npm install
    ```
 
 3. **Set up the environment variables:**
