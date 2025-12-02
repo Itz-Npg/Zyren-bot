@@ -21,7 +21,7 @@
     "dokdo": "^1.0.1",
     "dotenv": "^16.4.7",
     "esm": "^3.2.25",
-    "express": "^5.1.0",
+    "express": "^5.2.0",
     "figlet": "^1.8.0",
     "kazagumo": "^3.2.2",
     "kazagumo-spotify": "^2.1.1",
